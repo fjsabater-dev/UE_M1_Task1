@@ -1,2 +1,30 @@
-# UE_M1_Task1
-Crowfunding HTML
+# Ragnarok: The Last Winter
+
+> Work in progress: this README grows with every feature branch.
+
+Crowdfunding website for a fictional Norse fantasy board game. Academic project for the HTML assignment of the Master's Degree in Web Development.
+
+## Tech Stack
+
+- HTML5 only (no CSS or JavaScript)
+- Git and GitHub
+
+## Getting started
+
+1. Clone the repository.
+2. Open the folder in VS Code.
+3. Right-click `index.html` and select **Open with Live Server**.
+
+## Pages
+
+| File | Purpose |
+|---|---|
+| `index.html` | Campaign overview |
+| `juego.html` | Game details |
+| `recompensas.html` | Reward tiers |
+| `aportar.html` | Contribution form |
+
+## Testing
+
+- Validate every page with the [W3C validator](https://validator.w3.org/).
+-Check keyboard accessibility: move through links with `Tab` and open them with `Enter`.
