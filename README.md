@@ -27,4 +27,16 @@ Crowdfunding website for a fictional Norse fantasy board game. Academic project 
 ## Testing
 
 - Validate every page with the [W3C validator](https://validator.w3.org/).
--Check keyboard accessibility: move through links with `Tab` and open them with `Enter`.
+- Check keyboard accessibility: move through links with `Tab` and open them with `Enter`.
+
+## Project structure
+
+```text
+UE_M1_Task1/
+├── imagenes/            # Images and media
+├── index.html
+├── juego.html
+├── recompensas.html
+├── aportar.html
+└── README.md
+```
