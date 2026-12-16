@@ -40,3 +40,8 @@ UE_M1_Task1/
 ├── aportar.html
 └── README.md
 ```
+
+## Media credits
+
+- Images and trailer generated with AI for this academic project
+- Music without copyright from [Pixabay](https://pixabay.com/es/)
