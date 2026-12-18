@@ -21,6 +21,101 @@
     <main>
         <h1>Haz tu aportación</h1>
         <p>Completa el formulario para apoyar la campaña y reservar tu recompensa.</p>
+        <form method="post">
+            <p>Los campos marcados con * son obligatorios.</p>
+            <fieldset>
+                <legend>Tus datos</legend>
+                <p>
+                    <label for="name">Nombre y apellidos *</label>
+                    <input type="text" id="name" name="name" autocomplete="name" required>
+                </p>
+                <p>
+                    <label for="email">Correo electrónico *</label>
+                    <input type="email" id="email" name="email" autocomplete="email" required>
+                </p>
+                <p>
+                    <label for="phone">Teléfono</label>
+                    <input type="tel" id="phone" name="phone" autocomplete="tel" pattern="[+]?[0-9 ]{9,15}">
+                </p>
+            </fieldset>
+            <fieldset>
+                <legend>Tu recompensa *</legend>
+                <p>
+                    <input type="radio" id="villager" name="reward" value="villager" required>
+                    <label for="villager">Aldeano (5&nbsp;€)</label>
+                </p>
+                <p>
+                    <input type="radio" id="explorer" name="reward" value="explorer" required>
+                    <label for="explorer">Explorador (15&nbsp;€)</label>
+                </p>
+                <p>
+                    <input type="radio" id="warrior" name="reward" value="warrior" required>
+                    <label for="warrior">Guerrero (35&nbsp;€)</label>
+                </p>
+                <p>
+                    <input type="radio" id="berserker" name="reward" value="berserker" required>
+                    <label for="berserker">Berserker (55&nbsp;€)</label>
+                </p>
+                <p>
+                    <input type="radio" id="jarl" name="reward" value="jarl" required>
+                    <label for="jarl">Jarl (85&nbsp;€)</label>
+                </p>
+                <p>
+                    <input type="radio" id="legend" name="reward" value="legend" required>
+                    <label for="legend">Leyenda (150&nbsp;€)</label>
+                </p>
+                <p>
+                    <label for="amount">Importe de tu aportación en euros *</label>
+                    <input type="number" id="amount" name="amount" min="5" max="10000" step="1" required>
+                </p>
+                <p>
+                    <label for="size">Talla de camiseta (solo nivel Leyenda)</label>
+                    <select id="size" name="size">
+                        <option value="">Sin camiseta</option>
+                        <option value="s">S</option>
+                        <option value="m">M</option>
+                        <option value="l">L</option>
+                        <option value="xl">XL</option>
+                        <option value="xxl">XXL</option>
+                    </select>
+                </p>
+            </fieldset>
+            <fieldset>
+                <legend>Dirección de envío</legend>
+                <p>
+                    <label for="address">Dirección *</label>
+                    <input type="text" id="address" name="address" autocomplete="address-line1" required>
+                </p>
+                <p>
+                    <label for="postal-code">Código postal *</label>
+                    <input type="text" id="postal-code" name="postal-code" autocomplete="postal-code" minlength="4" maxlength="10" required>
+                </p>
+                <p>
+                    <label for="city">Ciudad *</label>
+                    <input type="text" id="city" name="city" autocomplete="address-level2" required>
+                </p>
+                <p>
+                    <label for="country">País *</label>
+                    <input type="text" id="country" name="country" autocomplete="country-name" required>
+                </p>
+            </fieldset>
+            <fieldset>
+                <legend>Para terminar</legend>
+                <p>
+                    <label for="comment">Comentario</label>
+                    <textarea id="comment" name="comment" rows="4" cols="50" maxlength="500"></textarea>
+                </p>
+                <p>
+                    <input type="checkbox" id="newsletter" name="newsletter">
+                    <label for="newsletter">Deseo recibir novedades sobre el juego mediante correo electrónico</label>
+                </p>
+                <p>
+                    <input type="checkbox" id="terms" name="terms" required>
+                    <label for="terms">Acepto las condiciones de la campaña *</label>
+                </p>
+            </fieldset>
+            <p><button type="submit">Enviar aportación</button></p>
+        </form>
     </main>
 
     <footer>
