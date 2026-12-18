@@ -29,11 +29,13 @@ Crowdfunding website for a fictional Norse fantasy board game. Academic project 
 - **Home:** cover image with caption, funding progress bar and campaign figures.
 - **Game:** game details, turn phases, hero cards and a subtitled trailer.
 - **Rewards:** accessible rewards table and FAQ with expandable answers.
+- **Contribute:** contribution form with labels, grouped fields and native validation.
 
 ## Testing
 
 - Validate every page with the [W3C validator](https://validator.w3.org/).
 - Check keyboard accessibility: move through links with `Tab` and open them with `Enter`.
+- Submit the form empty or with wrong data to check native validation.
 
 ## Project structure
 
