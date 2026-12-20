@@ -36,6 +36,7 @@ Crowdfunding website for a fictional Norse fantasy board game. Academic project 
 - Validate every page with the [W3C validator](https://validator.w3.org/).
 - Check keyboard accessibility: move through links with `Tab` and open them with `Enter`.
 - Submit the form empty or with wrong data to check native validation.
+- Run Lighthouse (accessibility, best practices and SEO) on every page.
 
 ## Project structure
 
