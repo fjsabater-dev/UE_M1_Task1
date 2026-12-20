@@ -1,8 +1,8 @@
 # Ragnarok: The Last Winter
 
-> Work in progress: this README grows with every feature branch.
-
 Crowdfunding website for a fictional Norse fantasy board game. Academic project for the HTML assignment of the Master's Degree in Web Development.
+
+**Live demo:** https://fjsabater-dev.github.io/UE_M1_Task1/
 
 ## Tech Stack
 
@@ -47,6 +47,7 @@ UE_M1_Task1/
 ├── juego.html
 ├── recompensas.html
 ├── aportar.html
+├── Resumen_UE_M1_Task1.pdf
 └── README.md
 ```
 
